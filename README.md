@@ -15,7 +15,7 @@ https://github.com/hugolatendresse/actuarial-agent-evals (Evaluation/testing rep
 
 https://github.com/RohanYashraj/CAS-Project-Health-Insurance-Fraud-Detection
 
-### LLM Claims Analysis
+### Leveraging Large Language Models for Unstructured Claims Data Analysis
 
 https://github.com/mdsight/llm-claims-analysis
 
